@@ -22,7 +22,7 @@ Primary objective: stable policy learning under continuous control
 
 Below is a **qualitative visualization of a trained TD3 policy** evaluated in the LunarLander continuous environment.
 
-![TD3 Policy Demonstration](https://raw.githubusercontent.com/AdrianKazi/DDPG-and-TD3-for-LunarLander-Env-Full/main/Trained-Lunar-Lander.gif)
+![TD3 Policy Demonstration](Trained-Lunar-Lander.gif)
 
 ### What this GIF shows
 
