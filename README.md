@@ -18,20 +18,26 @@ Primary objective: stable policy learning under continuous control
 
 ---
 
-## Policy Demonstration (GIF)
+## Policy Demonstration (TD3 — Evaluation GIF)
 
-Qualitative visualization of a trained TD3 policy:
+Below is a **qualitative visualization of a trained TD3 policy** evaluated in the LunarLander continuous environment.
 
-https://github.com/AdrianKazi/DDPG-and-TD3-for-LunarLander-Env-Full/blob/main/lunar_lander_demo_20251221_224456.gif
+![TD3 Policy Demonstration](https://raw.githubusercontent.com/AdrianKazi/DDPG-and-TD3-for-LunarLander-Env-Full/main/lunar_lander_demo_20251221_224456.gif)
 
-The GIF shows multiple independent evaluation runs executed using the same fully trained TD3 model. No learning occurs during rollout. Each episode starts from a different initial condition. The purpose of the visualization is to demonstrate policy consistency and stability across runs rather than a single cherry-picked trajectory.
+### What this GIF shows
 
-Observed behavior:
-- smooth descent trajectories
-- controlled thruster usage
-- stable landing behavior across multiple episodes
+- **Multiple independent evaluation episodes**
+- **Single, fully trained TD3 model** (no learning during rollout)
+- Each episode starts from a **different initial condition**
+- Visualization is **not cherry-picked** — it demonstrates consistency across runs
 
-In contrast, DDPG policies observed during experiments frequently exhibit oscillatory control and instability due to critic overestimation bias.
+### Observed behavior
+
+- smooth and stable descent trajectories  
+- controlled and efficient thruster usage  
+- consistent landing performance across episodes  
+
+In contrast, **DDPG policies** observed during the experiments frequently exhibit oscillatory control, unstable descent behavior, and sensitivity to small state perturbations. These effects are consistent with **critic overestimation bias** and unstable actor updates inherent to DDPG.
 
 ---
 
