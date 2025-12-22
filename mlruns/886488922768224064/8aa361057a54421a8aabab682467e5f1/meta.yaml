@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/adriankazi/Desktop/omscs/Reinforcement%20Learning%202025/7642RLDMSpring2025akazi35/project_2/mlruns/886488922768224064/8aa361057a54421a8aabab682467e5f1/artifacts
+end_time: 1740756317678
+entry_point_name: ''
+experiment_id: '886488922768224064'
+lifecycle_stage: active
+run_id: 8aa361057a54421a8aabab682467e5f1
+run_name: POLICY_DELAY_3__train
+run_uuid: 8aa361057a54421a8aabab682467e5f1
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1740745289901
+status: 3
+tags: []
+user_id: adriankazi

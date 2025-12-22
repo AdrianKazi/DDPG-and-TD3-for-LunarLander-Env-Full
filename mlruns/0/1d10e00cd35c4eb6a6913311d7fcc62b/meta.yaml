@@ -1,0 +1,16 @@
+artifact_uri: file:///Users/adriankazi/Desktop/omscs/Reinforcement Learning 2025/7642RLDMSpring2025akazi35/project_2/mlruns/0/1d10e00cd35c4eb6a6913311d7fcc62b/artifacts
+deleted_time: 1740335116790
+end_time: 1740246436876
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: deleted
+run_id: 1d10e00cd35c4eb6a6913311d7fcc62b
+run_name: DDPG_New__train
+run_uuid: 1d10e00cd35c4eb6a6913311d7fcc62b
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1740246436864
+status: 4
+tags: []
+user_id: adriankazi

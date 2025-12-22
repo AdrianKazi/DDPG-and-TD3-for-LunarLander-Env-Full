@@ -1,0 +1,16 @@
+artifact_uri: file:///Users/adriankazi/Desktop/omscs/Reinforcement%20Learning%202025/7642RLDMSpring2025akazi35/project_2/mlruns/884454901448785560/80feb778f20947739923cb27d4b7cd17/artifacts
+deleted_time: 1740732794356
+end_time: 1740683802366
+entry_point_name: ''
+experiment_id: '884454901448785560'
+lifecycle_stage: deleted
+run_id: 80feb778f20947739923cb27d4b7cd17
+run_name: TAU_0.01__train
+run_uuid: 80feb778f20947739923cb27d4b7cd17
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1740673888764
+status: 3
+tags: []
+user_id: adriankazi

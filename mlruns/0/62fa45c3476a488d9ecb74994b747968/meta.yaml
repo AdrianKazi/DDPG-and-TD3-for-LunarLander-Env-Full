@@ -1,0 +1,16 @@
+artifact_uri: file:///Users/adriankazi/Desktop/omscs/Reinforcement Learning 2025/7642RLDMSpring2025akazi35/project_2/mlruns/0/62fa45c3476a488d9ecb74994b747968/artifacts
+deleted_time: 1740335116778
+end_time: 1740260564680
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: deleted
+run_id: 62fa45c3476a488d9ecb74994b747968
+run_name: TD3_Agent__train
+run_uuid: 62fa45c3476a488d9ecb74994b747968
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1740255153766
+status: 4
+tags: []
+user_id: adriankazi

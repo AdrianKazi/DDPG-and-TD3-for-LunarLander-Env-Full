@@ -1,0 +1,16 @@
+artifact_uri: file:///Users/adriankazi/Desktop/omscs/Reinforcement%20Learning%202025/7642RLDMSpring2025akazi35/project_2/mlruns/884454901448785560/97bbea389a85487bb072c06d9ac1f826/artifacts
+deleted_time: 1740664948019
+end_time: 1740652732143
+entry_point_name: ''
+experiment_id: '884454901448785560'
+lifecycle_stage: deleted
+run_id: 97bbea389a85487bb072c06d9ac1f826
+run_name: CHECKING__train
+run_uuid: 97bbea389a85487bb072c06d9ac1f826
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1740651114252
+status: 4
+tags: []
+user_id: adriankazi

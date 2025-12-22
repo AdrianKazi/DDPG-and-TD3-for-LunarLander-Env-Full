@@ -1,0 +1,16 @@
+artifact_uri: file:///Users/adriankazi/Desktop/omscs/Reinforcement Learning 2025/7642RLDMSpring2025akazi35/project_2/mlruns/0/8db563c52cf94139b3557904deb2ec30/artifacts
+deleted_time: 1740613313682
+end_time: 1740357359739
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: deleted
+run_id: 8db563c52cf94139b3557904deb2ec30
+run_name: TEST__train
+run_uuid: 8db563c52cf94139b3557904deb2ec30
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1740357347014
+status: 4
+tags: []
+user_id: adriankazi

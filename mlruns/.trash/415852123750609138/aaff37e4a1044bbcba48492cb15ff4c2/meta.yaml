@@ -1,0 +1,16 @@
+artifact_uri: file:///Users/adriankazi/Desktop/omscs/Reinforcement Learning 2025/7642RLDMSpring2025akazi35/project_2/mlruns/415852123750609138/aaff37e4a1044bbcba48492cb15ff4c2/artifacts
+deleted_time: 1740873598213
+end_time: 1740873576908
+entry_point_name: ''
+experiment_id: '415852123750609138'
+lifecycle_stage: deleted
+run_id: aaff37e4a1044bbcba48492cb15ff4c2
+run_name: TARGET_POLICY_NOISE_0.3__train
+run_uuid: aaff37e4a1044bbcba48492cb15ff4c2
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1740873116132
+status: 4
+tags: []
+user_id: adriankazi
